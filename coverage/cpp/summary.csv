@@ -1,0 +1,16 @@
+filename,line_total,line_covered,line_percent,branch_total,branch_covered,branch_percent,function_total,function_covered,function_percent
+benchmark/benchmark.cpp,158,157,0.9940000000000001,0,0,,12,12,1.0
+Process/ProcessCommand.cpp,426,426,1.0,0,0,,16,16,1.0
+struct/Array/array.cpp,84,82,0.976,0,0,,15,15,1.0
+struct/hash/hesh_table.cpp,125,123,0.9840000000000001,0,0,,14,14,1.0
+struct/hash/hesh_table.h,2,2,1.0,0,0,,1,1,1.0
+struct/hash/open_table.cpp,164,161,0.982,0,0,,20,20,1.0
+struct/LinkedList/doublelist.cpp,154,154,1.0,0,0,,25,25,1.0
+struct/LinkedList/doublelist.h,2,2,1.0,0,0,,1,1,1.0
+struct/node.h,1,1,1.0,0,0,,1,1,1.0
+struct/Queue/queue.cpp,70,70,1.0,0,0,,11,11,1.0
+struct/SingleList/singleList.cpp,163,161,0.988,0,0,,23,23,1.0
+struct/Stack/stack.cpp,60,55,0.917,0,0,,11,11,1.0
+struct/Tree/tree.cpp,184,168,0.9129999999999999,0,0,,33,32,0.97
+struct/Tree/tree.h,1,1,1.0,0,0,,1,1,1.0
+struct/utils.h,94,85,0.904,0,0,,11,11,1.0
